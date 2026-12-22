@@ -5,7 +5,9 @@ class Solution {
         for(int i=0;i<nums.length;i++){
             if(nums[i]==1){
                 cnt++;
-                maxi=Math.max(maxi,cnt);
+                if(cnt>maxi){
+                    maxi=cnt;
+                }
             }
             else{
                 cnt=0;
