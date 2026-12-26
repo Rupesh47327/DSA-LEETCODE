@@ -14,11 +14,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Rupesh47327/DSA-LEETCODE/tree/master/0007-reverse-integer) |
 | [0268-missing-number](https://github.com/Rupesh47327/DSA-LEETCODE/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/Rupesh47327/DSA-LEETCODE/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/Rupesh47327/DSA-LEETCODE/tree/master/0507-perfect-number) |
 ## Binary Search
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Rupesh47327/DSA-LEETCODE/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/Rupesh47327/DSA-LEETCODE/tree/master/0367-valid-perfect-square) |
 ## Bit Manipulation
 |  |
 | ------- |
