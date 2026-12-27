@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Rupesh47327/DSA-LEETCODE/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Rupesh47327/DSA-LEETCODE/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -29,4 +30,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Rupesh47327/DSA-LEETCODE/tree/master/0268-missing-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/Rupesh47327/DSA-LEETCODE/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
